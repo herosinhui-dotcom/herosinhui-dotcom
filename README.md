@@ -1,16 +1,15 @@
-## Hi there 👋
+# BuildCalc
 
-<!--
-**herosinhui-dotcom/herosinhui-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Practical construction calculators for people who are about to buy materials,
+not for people who like formulas. I built it after repeatedly getting different
+answers from different online estimators for the same 10x12 shed slab.
 
-Here are some ideas to get you started:
+Each calculator shows the assumptions it uses: coverage rates, waste factors,
+and the real package sizes you can actually buy. Results are meant as a
+planning starting point, always confirm with your supplier.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Concrete, tile, drywall, flooring, paint, decking, gravel and fencing calculators
+- Metric and imperial inputs
+- Worked examples for common room and slab sizes
+
+Site: https://buildkitcalc.top
